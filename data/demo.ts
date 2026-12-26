@@ -1,0 +1,43 @@
+export const zones = [
+  {
+    id: "1",
+    title: "Sharp curve ahead",
+    type: "Sharp Curve",
+    road: "NH-44",
+    distance: "500 m",
+    severity: "High",
+    speedLimit: 40,
+    latitude: 20.2961,
+    longitude: 85.8245,
+    verified: true,
+    description:
+      "Tight curve on this sample road segment. Reduce speed gradually and stay in your lane.",
+  },
+  {
+    id: "2",
+    title: "Junction ahead",
+    type: "Intersection",
+    road: "NH-16",
+    distance: "1.2 km",
+    severity: "Medium",
+    speedLimit: 50,
+    latitude: 20.303,
+    longitude: 85.82,
+    verified: true,
+    description:
+      "Cross traffic may enter from the connecting road. Stay alert.",
+  },
+  {
+    id: "3",
+    title: "Low visibility section",
+    type: "Poor Visibility",
+    road: "SH-12",
+    distance: "2 km",
+    severity: "Medium",
+    speedLimit: 40,
+    latitude: 20.288,
+    longitude: 85.83,
+    verified: false,
+    description: "Community report awaiting verification.",
+  },
+];

@@ -1,0 +1,1 @@
+export function evaluateSpeed(speed:number,limit:number){const d=Math.round(speed-limit);return{over:d>3,difference:d,severity:d>10?'High':d>3?'Medium':'Low',message:d>10?'Speed is significantly above the configured limit. Slow down gradually when safe.':d>3?'You may be above the posted limit. Reduce speed gradually when safe.':'You are within the configured speed range.'};}

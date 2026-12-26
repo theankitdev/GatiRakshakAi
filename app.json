@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "GatiRakshak AI",
+    "slug": "gatirakshak-ai",
+    "scheme": "gatirakshak",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "GatiRakshak AI uses your location to show nearby road risks and speed guidance."
+        }
+      ],
+      "expo-font"
+    ],
+    "android": {
+      "package": "in.gatirakshak.ai",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "in.gatirakshak.ai",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "GatiRakshak AI uses your location to show nearby road risks and speed guidance."
+      }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4ad24b46-8e36-459b-9400-4a1dfe098344"
+      }
+    }
+  }
+}
